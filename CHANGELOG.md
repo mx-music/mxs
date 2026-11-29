@@ -1,6 +1,6 @@
 # Changelog for mxs v0.7
 
-## Unreleased
+## v0.7.4 (2026-11-29)
 
 ### 1. Bug fixes
 
