@@ -68,7 +68,7 @@ electric_bass 71fcf45212bea0c5
 deep_bass 3678b4e3e9fdf47d
 cavaquinho 43c7ac2ac90202ed
 bandolim 4ea816c1024750cd
-harp 4e1a1249ddf8847d
+harp ff3b12d7cee07d05
 sitar 72330ac9def2d3f9
 tanpura dc015a17d7353235
 electric_piano e01f925d33ddb23d

@@ -5,6 +5,7 @@
 ### 1. Bug fixes
 
   * [synths] `glockenspiel` notes from C6 to D6 ring their fundamental, where a smear of noise around it stood in, as the fit now finds those recordings' pitch; its partials are followed up to 16 kHz, where they stopped at 8 kHz, so its high bars ring their overtones above that
+  * [synths] `harp` notes start without the hiss beside their overtones, where noise stood in for an overtone sharper than a harmonic and for one of a pair of lines too close to part; each partial rises as the recording's does, where all started within a millisecond, and its partials are followed up to 16 kHz, so a high string's pluck rings its overtones above 8 kHz
 
 ## v0.7.3 (2026-11-24)
 
